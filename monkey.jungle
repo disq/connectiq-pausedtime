@@ -1,1 +1,14 @@
 project.manifest = manifest.xml
+
+# Edges whose built-in field titles are all caps. Older ones use title case, from resources/.
+edge540.resourcePath = $(edge540.resourcePath);caps-resources
+edge550.resourcePath = $(edge550.resourcePath);caps-resources
+edge840.resourcePath = $(edge840.resourcePath);caps-resources
+edge850.resourcePath = $(edge850.resourcePath);caps-resources
+edge1040.resourcePath = $(edge1040.resourcePath);caps-resources
+edge1050.resourcePath = $(edge1050.resourcePath);caps-resources
+edge1060.resourcePath = $(edge1060.resourcePath);caps-resources
+edgeexplore2.resourcePath = $(edgeexplore2.resourcePath);caps-resources
+edgeexplore3.resourcePath = $(edgeexplore3.resourcePath);caps-resources
+edgeexplore3plus.resourcePath = $(edgeexplore3plus.resourcePath);caps-resources
+edgemtb.resourcePath = $(edgemtb.resourcePath);caps-resources
